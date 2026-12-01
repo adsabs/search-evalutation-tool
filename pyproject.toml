@@ -48,6 +48,9 @@ build-backend = "setuptools.build_meta"
 include = ["search_eval*"]
 exclude = ["search_eval.tests*"]
 
+[tool.setuptools.package-data]
+search_eval = ["frontend_dist/*", "frontend_dist/assets/*"]
+
 [tool.pytest.ini_options]
 addopts = "-v -Wdefault --cov=search_eval --cov-report=term-missing"
 cache_dir = ".tmp/"
