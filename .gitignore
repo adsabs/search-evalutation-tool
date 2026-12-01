@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.tmp/
+.pytest_cache/
+.coverage
+coverage.xml
+
+# Virtual environments.
+.venv/
+venv/
+
+# Local configuration and secrets.
+local_config.py
+.env
+.env.*
+
+.DS_Store
+
+# Claude Code local state.
+.claude/
+
+# adsmutils writes its log here.
+logs/
