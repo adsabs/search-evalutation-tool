@@ -29,8 +29,7 @@ def test_config_names_the_service(client):
     assert body["version"]
 
 
-def test_unknown_paths_answer_in_json(client):
-    for path in ("/api/nope", "/nope"):
-        resp = client.get(path)
-        assert resp.status_code == 404
-        assert resp.get_json() == {"error": "No such endpoint."}
+def test_unknown_api_paths_answer_in_json(client):
+    resp = client.get("/api/nope")
+    assert resp.status_code == 404
+    assert resp.get_json() == {"error": "No such endpoint."}

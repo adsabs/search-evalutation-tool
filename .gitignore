@@ -24,3 +24,8 @@ local_config.py
 
 # adsmutils writes its log here.
 logs/
+
+# Frontend dependencies and build output (built in CI and in the image).
+frontend/node_modules/
+frontend/*.tsbuildinfo
+search_eval/frontend_dist/
